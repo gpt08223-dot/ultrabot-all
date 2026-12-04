@@ -16,9 +16,7 @@
 
 ## Деплой на Altare
 
-[![Deploy on Altare](https://deploy.altare.gg/gpt08223-dot/ultrabot-all.svg)](https://deploy.altare.gg/gpt08223-dot/ultrabot-all)
-
-1. Открой кнопку **Deploy on Altare** или выбери репозиторий `gpt08223-dot/ultrabot-all` в **Apps → New app**. Укажи ветку `main` и Python 3.12.
+1. В консоли Altare открой **Apps → New app**, выбери репозиторий `gpt08223-dot/ultrabot-all`, ветку `main` и Python 3.12.
 2. Проверь команды в **Build and run**.
 
    | Поле | Значение |
@@ -29,7 +27,7 @@
 3. Останови старые инстансы на Render для ботов, которых переносишь. У каждого бота должен быть только один процесс polling.
 4. В **Deployments → Settings → Variables** добавь новые токены для Production и сохрани настройки. Altare перезапустит приложение. Проверь `/start` у каждого перенесённого бота. В **Health and caching** можно указать `/health`.
 
-[Документация Altare](https://docs.altare.gg/apps)
+[Открыть консоль Altare](https://console.altare.gg/) · [Документация Altare](https://docs.altare.gg/apps)
 
 ## Локальный запуск
 
